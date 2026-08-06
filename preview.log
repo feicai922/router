@@ -1,0 +1,20 @@
+npm verbose cli D:\APP\Nodejs\node.exe D:\APP\Nodejs\node_modules\npm\bin\npm-cli.js
+npm info using npm@10.9.3
+npm info using node@v22.20.0
+npm verbose title npm run preview --port 4177
+npm verbose argv "run" "preview" "--" "--port" "4177"
+npm verbose logfile logs-max:10 dir:D:\APP\Nodejs\node_cache\_logs\2026-08-06T07_13_41_392Z-
+npm verbose logfile D:\APP\Nodejs\node_cache\_logs\2026-08-06T07_13_41_392Z-debug-0.log
+
+> site-nav@1.0.0 preview
+> vite preview --port 4177
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m4177[22m/[39m
+[2m  [32m➜[39m  [1mNetwork[22m[2m: use [22m[1m--host[22m[2m to expose[22m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+npm verbose cwd D:\Code\小网页\router
+npm verbose os Windows_NT 10.0.26100
+npm verbose node v22.20.0
+npm verbose npm  v10.9.3
+npm verbose exit 1
+npm verbose code 1
